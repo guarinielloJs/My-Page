@@ -15,6 +15,7 @@
     />
     <link rel="icon" href="./assets/guariniellotech.png" />
     <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/height.css" />
     <title>Criação de Sites Profissionais | Guilherme Guariniello</title>
   </head>
   <body>
@@ -26,6 +27,13 @@
         <a href="./about.html" class="header-links">Sobre Mim</a>
         <a href="./contact.html" class="header-links">Contato</a>
       </nav>
+      <select onchange="changePage()" class="header-select">
+        <option value="index.html"><strong>Início</strong></option>
+        <option value="projects.html">Projetos</option>
+        <option value="services.html">Serviços</option>
+        <option value="about.html">Sobre Mim</option>
+        <option value="contact.html">Contato</option>
+      </select>
     </header>
     <main>
       <section class="home-section">
@@ -50,4 +58,5 @@
       </section>
     </main>
   </body>
+  <script src="script.js"></script>
 </html>

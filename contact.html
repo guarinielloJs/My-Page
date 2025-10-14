@@ -15,6 +15,7 @@
     />
     <link rel="icon" href="./assets/guariniellotech.png" />
     <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/height.css" />
     <title>Entre em Contato | Solicite um Orçamento | Guilherme Dev</title>
 </head>
 <body>
@@ -26,6 +27,13 @@
         <a href="./about.html" class="header-links">Sobre Mim</a>
         <a href="./contact.html" class="header-links"><strong>Contato</strong></a>
       </nav>
+      <select onchange="changePage()" class="header-select">
+        <option value="contact.html"><strong>Contato</strong></option>
+        <option value="index.html">Início</option>
+        <option value="projects.html">Projetos</option>
+        <option value="services.html">Serviços</option>
+        <option value="about.html">Sobre Mim</option>
+      </select>
     </header>
     <main>
         <section class="contact-section">
@@ -63,4 +71,5 @@
         </section>
     </main>
 </body>
+<script src="./script.js"></script>
 </html>
